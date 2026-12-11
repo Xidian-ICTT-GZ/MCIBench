@@ -4,6 +4,8 @@
 
 MCIBench is a multilingual code intelligence benchmark for problem-aligned code generation and directed code translation. It preserves prompts, model outputs, executable submissions, execution status, failure type, runtime, memory usage, and derived pass@k artifacts.
 
+[Live Demo: http://119.29.239.29:9091/](http://119.29.239.29:9091/)
+
 ## Repository Layout
 
 ```text
